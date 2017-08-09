@@ -15,6 +15,7 @@ The chip parameters were random numbers in the following ranges.
 These random numbers were fed into the following two equations to get drop size and generation rate.
 
 `Drop Size = (Orifice Size * Aspect Ratio * Width Ratio * Orifice Length * Water Input Width)/(Oil Input Width * Capillary Number * Flow Rate Ratio *10)`
+
 `Generation Rate = ([Oil Input Width + Aspect Ratio + Width Ratio + Orifice Length + Water Input Width + Flow Rate Ratio] * Capillary Number * 5000) / (Orifice Size)`
  
 
