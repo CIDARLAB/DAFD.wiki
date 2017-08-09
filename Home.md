@@ -3,7 +3,7 @@ The current version of DAFD suggests design constraints for a droplet generator 
 
 Any additions (either new kinds of data or new interpolation models) can be tested with interpolation_accuracy_test.py.
 
-* GUI Usage
-* Interpolation Code Walkthrough
-* M5P Tree Interpolation
-* Accuracy Tests
+* [GUI Usage](https://github.com/CIDARLAB/DAFD/wiki/GUI-Usage)
+* [RBF Interpolation](https://github.com/CIDARLAB/DAFD/wiki/RBF-Interpolation)
+* [M5P  Tree Interpolation](https://github.com/CIDARLAB/DAFD/wiki/M5P-Trees)
+* [Accuracy Test](https://github.com/CIDARLAB/DAFD/wiki/Accuracy-Tests)
