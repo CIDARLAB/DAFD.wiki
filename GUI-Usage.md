@@ -16,3 +16,6 @@ If one of your chip design parameters needs to be in a certain range, enter the 
 
 ## Desired Values
 Enter in your desired droplet generation rate and droplet diameter. Note that you can leave one of these inputs blank if you do not care about it's value. For instance, if you want droplets with diameter of 100 micrometers produced at any rate, put 100 in the droplet size input box and nothing in the generation rate input box. 
+
+## Outputs
+Once you run DAFD, your suggested chip parameters should appear at the bottom of the GUI.
