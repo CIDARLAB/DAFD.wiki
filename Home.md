@@ -1,4 +1,4 @@
-# Design Automation for Fluid Dynamics
+# Design Automation of Fluid Dynamics
 DAFD is a design automation tool for microfluidic droplet generators that can suggest design parameters which will meet user-supplied desired generation rates and size. 
 
 # Folder Structure
